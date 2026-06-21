@@ -1,0 +1,16 @@
+# Compiled binary (rebuilt from source by clean.sh)
+keyboard_cleaner
+
+# Swift / build artifacts
+*.o
+*.swiftmodule
+.build/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
