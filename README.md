@@ -41,6 +41,32 @@ can intercept them.
   Line Tools — install them with `xcode-select --install` if needed.
 - A one-time **Accessibility** permission for your terminal (see below).
 
+## Installation
+
+**Homebrew:**
+
+```
+brew install mayaanhafeez/tap/keyboard-cleaner-cli
+```
+
+This compiles the single Swift file locally (no prebuilt binary, no signing
+needed) and puts `keyboard_cleaner` on your `PATH`. Run it the same way as
+`clean.sh` below, just without the `./`:
+
+```
+keyboard_cleaner          # menu-bar app, initial duration 60s
+keyboard_cleaner 90 --cli # terminal mode, custom duration
+```
+
+**Or run it straight from source** — see [`clean.sh`](clean.sh) below, which
+builds it for you and needs nothing installed beyond the Swift toolchain:
+
+```
+git clone https://github.com/mayaanhafeez/keyboard_cleaner
+cd keyboard_cleaner
+./clean.sh
+```
+
 ## Usage
 
 There are two modes: a **menu-bar app** (default) and the original **terminal
